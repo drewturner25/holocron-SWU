@@ -21,7 +21,7 @@
     "paths": {
       "@/*": ["./*"]
     }
-  },
+  }, //test
   "include": [
     "next-env.d.ts",
     "**/*.ts",
